@@ -1,0 +1,6 @@
+@use '../base/_mixins.scss' as m;
+
+
+.auth {
+    @include m.contenedor-sm;
+}

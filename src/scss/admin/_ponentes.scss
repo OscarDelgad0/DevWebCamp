@@ -1,0 +1,28 @@
+@use 'base/mixins' as m;
+@use 'base/variables' as v;
+
+.listado-ponentes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    @include m.grid(1, 1rem);
+    background-color: rgba(255, 255, 255, 0);
+    
+    &__ponente{
+        color: v.$azul;
+        border:1px solid v.$azul;
+        padding: 1rem;
+        border-radius: 1rem;
+        text-align: center;
+        
+        &:hover {
+            cursor: pointer;
+        }
+
+        &--seleccionado {
+            // @extend .listado-ponentes__ponente;
+            background-color: v.$azul !important;
+            color: v.$blanco !important;
+        }
+    }
+}
